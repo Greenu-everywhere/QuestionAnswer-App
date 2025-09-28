@@ -1,0 +1,32 @@
+.preference {
+  margin: 10px;
+}
+.preference .top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.preference .top div {
+  display: flex;
+  align-items: center;
+  color: #3f61c5;
+  font-size: 20px;
+}
+.preference .bottom {
+}
+.preference .bottom div {
+  height: 250px;
+  width: 250px;
+  float: left;
+  margin: 25px;
+  opacity: 100%;
+  border-radius: 20px;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px 0px 0px 0px;
+}
+.preference .bottom div:active {
+  opacity: 50%;
+}
